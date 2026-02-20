@@ -1,0 +1,20 @@
+STAGE 1: DATASET STATISTICS
+========================================
+Dataset: Fashion-MNIST
+Total samples: 70,000
+Labeled:    11,200
+Unlabeled:  44,800
+Validation: 7,000
+Test:       7,000
+
+Class distribution (labeled set):
+  Class 0 (T-shirt/top): 1138
+  Class 1 (Trouser): 1137
+  Class 2 (Pullover): 1091
+  Class 3 (Dress): 1117
+  Class 4 (Coat): 1106
+  Class 5 (Sandal): 1126
+  Class 6 (Shirt): 1112
+  Class 7 (Sneaker): 1108
+  Class 8 (Bag): 1170
+  Class 9 (Ankle boot): 1095
